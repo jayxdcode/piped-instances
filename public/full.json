@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:03:22.743Z",
+  "generated_at": "2026-12-12T22:38:37.107Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
@@ -11,23 +11,13 @@
       "suggestions": [
         {
           "kind": "suggest",
-          "term": "Never Gonna Give You Up",
+          "term": "союз советский социалистических республик",
           "path": "/suggestions",
-          "url": "https://pipedapi.ducks.party/suggestions?query=Never%20Gonna%20Give%20You%20Up&music=true",
+          "url": "https://pipedapi.ducks.party/suggestions?query=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 139,
-          "body_sample": "[\"never gonna give you up\",\"never gonna give you up rick astley\",\"never gonna give you up karaoke\",\"never gonna give you up lyrics\",\"never gonna give you up piano\",\"never gonna give you up remix\",\"never gonna give you up voice crack\",\"never gonna give you up meme\",\"never gonna give you up 10 hours\",\"never gonna give yo"
-        },
-        {
-          "kind": "suggest",
-          "term": "imagine dragons",
-          "path": "/suggestions",
-          "url": "https://pipedapi.ducks.party/suggestions?query=imagine%20dragons&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 157,
-          "body_sample": "[\"imagine dragons\",\"imagine dragons demons\",\"imagine dragons believer\",\"imagine dragons thunder\",\"imagine dragons live\",\"imagine dragons believer official\",\"imagine dragons lil baby\",\"imagine dragons radioactive\",\"imagine dragons playlist\",\"imagine dragons lyrics\",\"imagine dragons bones\",\"imagine dragons enemy\",\"imagin"
+          "time_ms": 168,
+          "body_sample": "[\"cccp national anthem 1977\",\"soviet anthem belarus\",\"soviet national anthem 1977\",\"soviet anthem 1977 parade\"]"
         },
         {
           "kind": "suggest",
@@ -36,32 +26,42 @@
           "url": "https://pipedapi.ducks.party/suggestions?query=erika&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 163,
-          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika\",\"erika isac\",\"erika piano tutorial\",\"erika jayne\",\"erika knight\",\"erika i don't know\",\"erika song piano\",\"erika knight vs carla jade\",\"erika kirk druski\",\"erika kirk entrance\",\"erika costell\"]"
+          "time_ms": 161,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika piano tutorial\",\"erika\",\"erika piano tutorial full song\",\"erika song piano\",\"erika i don't know\",\"erika jayne\",\"erika eleniak\",\"erika knight\",\"erika knight vs carla jade\",\"erika kirk druski\"]"
+        },
+        {
+          "kind": "suggest",
+          "term": "iris out",
+          "path": "/suggestions",
+          "url": "https://pipedapi.ducks.party/suggestions?query=iris%20out&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 140,
+          "body_sample": "[\"iris out\",\"iris out reaction\",\"iris out kenshi yonezu\",\"iris out english cover\",\"iris out piano\",\"iris out dance\",\"iris out live\",\"iris out karaoke\",\"iris out cover\",\"iris out 1 hour\",\"iris out lyrics\",\"iris out chainsaw man\",\"iris out guitar\",\"iris out instrumental\"]"
         }
       ],
       "searches": [
         {
           "kind": "search",
-          "term": "Never Gonna Give You Up",
+          "term": "erika",
           "filter": "all",
           "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=Never%20Gonna%20Give%20You%20Up&filter=all",
+          "url": "https://pipedapi.ducks.party/search?q=erika&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 655,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=dQw4w9WgXcQ\",\"type\":\"stream\",\"title\":\"Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/dQw4w9WgXcQ/hq720.jpg?host=i.ytimg.com&rs=AOn4CLDRxusbm2_TGTnDWEIhBTYW2cUQkw&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg%3D%3D\",\"u"
+          "time_ms": 629,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=JNa8Io51gQM\",\"type\":\"stream\",\"title\":\"Erika Hammond unpacks 'RHONY' drink throw, Jessel and Devyn’s tense 'WWHL' episode and more with VRT\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/JNa8Io51gQM/hq720.jpg?host=i.ytimg.com&rs=AOn4CLAKu5C4Yz9Frk9OzfqzE9Vr-IAFtA&sqp=-oaymwEcCNAFEJQDSFXyq4qp"
         },
         {
           "kind": "search",
-          "term": "iris out",
+          "term": "imagine dragons",
           "filter": "music_songs",
           "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=iris%20out&filter=music_songs",
+          "url": "https://pipedapi.ducks.party/search?q=imagine%20dragons&filter=music_songs",
           "ok": true,
           "status": 200,
-          "time_ms": 413,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Cb0JZhdmjtg\",\"type\":\"stream\",\"title\":\"IRIS OUT\",\"thumbnail\":\"https://piped-proxy.ducks.party/VGf2lFXKQdSyrz2g3Czj66doPtUxvJBrWDK6UFeOj8zRqS-tgs_D8FG5-8pYTX-Uh9FxZBDJIXtN1nKF=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Kenshi Yonezu\",\"uploaderUrl\":\"/channel/UCC_OGcKdYY-aWF"
+          "time_ms": 355,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Kx7B-XvmFtE\",\"type\":\"stream\",\"title\":\"Believer\",\"thumbnail\":\"https://piped-proxy.ducks.party/weYQWfEwWNPOuAm34geXN1LkSYPlsJay78NnQgHC3PKsyZcdvBHIsMtqoFh3rioA4XgMdHMQd3h6vH6mbA=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Imagine Dragons\",\"uploaderUrl\":\"/channel/UC0aXrjVxG5"
         },
         {
           "kind": "search",
@@ -71,8 +71,8 @@
           "url": "https://pipedapi.ducks.party/search?q=ado&filter=music_videos",
           "ok": true,
           "status": 200,
-          "time_ms": 431,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=ssMSyTNfKTo\",\"type\":\"stream\",\"title\":\"Ado - 'うっせぇわ (Usseewa)' Lyrics [Color Coded Kanji/Rom/Eng]\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/ssMSyTNfKTo/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3lg7Vs2bUGiSiVVJ1L7yOXV2z6_ZA&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Eroro\""
+          "time_ms": 381,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=XAijgHUGsMg\",\"type\":\"stream\",\"title\":\"Ado、本人が登場しライブで歌う姿が初めてCMに！新曲「ロックスター」を初公開！　丸紅新TV-CM「できないことは、みんなでやろう。「LIVE」篇」\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/XAijgHUGsMg/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3mEHOVK8QH41pDAeuVzEzvm33VXkQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploa"
         }
       ],
       "metrics": {
@@ -81,11 +81,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 153,
-        "avg_search_ms": 500,
-        "combined_latency_ms": 653
+        "avg_suggestion_ms": 156,
+        "avg_search_ms": 455,
+        "combined_latency_ms": 611
       },
-      "checked_at": "2026-12-12T06:03:17.964Z",
+      "checked_at": "2026-12-12T22:38:29.875Z",
       "version": "2026.0.0",
       "isLatest": true
     },
@@ -102,63 +102,63 @@
           "url": "https://api.piped.private.coffee/suggestions?query=iris%20out&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 151,
-          "body_sample": "[\"iris out\",\"iris out english cover\",\"iris out karaoke\",\"iris out kenshi yonezu\",\"iris out reaction\",\"iris out cover\",\"iris out piano\",\"iris out dance\",\"iris out live\",\"iris out lyrics\",\"iris out 1 hour\",\"iris out chainsaw man\",\"iris out guitar\",\"iris out opening\"]"
+          "time_ms": 498,
+          "body_sample": "[\"iris out\",\"iris out reaction\",\"iris out kenshi yonezu\",\"iris out english cover\",\"iris out piano\",\"iris out dance\",\"iris out live\",\"iris out karaoke\",\"iris out cover\",\"iris out 1 hour\",\"iris out lyrics\",\"iris out chainsaw man\",\"iris out guitar\",\"iris out instrumental\"]"
         },
         {
           "kind": "suggest",
-          "term": "ado",
+          "term": "Never Gonna Give You Up",
           "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=ado&music=true",
+          "url": "https://api.piped.private.coffee/suggestions?query=Never%20Gonna%20Give%20You%20Up&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 177,
-          "body_sample": "[\"adopt me\",\"ado\",\"adonis fury joshua\",\"adore you\",\"adom tv live\",\"adom fm 106.3 live\",\"adolescence\",\"adopt me christmas\",\"adonis fury\",\"adonai nathaniel bassey\",\"adopt me trading\",\"adopt me house build\",\"adoration live\",\"adolf hitler\"]"
+          "time_ms": 154,
+          "body_sample": "[\"never gonna give you up\",\"never gonna give you up rick astley\",\"never gonna give you up karaoke\",\"never gonna give you up cover\",\"never gonna give you up piano\",\"never gonna give you up lyrics\",\"never gonna give you up remix\",\"never gonna give you up voice crack\",\"never gonna give you up meme\",\"never gonna give you u"
         },
         {
           "kind": "suggest",
-          "term": "rick astley",
+          "term": "erika",
           "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=rick%20astley&music=true",
+          "url": "https://api.piped.private.coffee/suggestions?query=erika&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 186,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley royal albert hall 2026\",\"rick astley together forever\",\"rick astley songs\",\"rick astley glastonbury 2023\",\"rick astley the smiths\",\"rick astley foo fighters\",\"rick astley remix\",\"rick astley youtube\",\"rick astley take me to your heart\",\"rick astley cry f"
+          "time_ms": 150,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika piano tutorial\",\"erika\",\"erika piano tutorial full song\",\"erika song piano\",\"erika i don't know\",\"erika jayne\",\"erika eleniak\",\"erika knight\",\"erika knight vs carla jade\",\"erika kirk druski\"]"
         }
       ],
       "searches": [
         {
           "kind": "search",
-          "term": "imagine dragons",
+          "term": "ado",
           "filter": "all",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=imagine%20dragons&filter=all",
+          "url": "https://api.piped.private.coffee/search?q=ado&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 654,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=4pkOoKf_e8U\",\"type\":\"stream\",\"title\":\"IMAGINE DRAGONS ~ ✨ ✨ Greatest Hits Full Album 2024\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/4pkOoKf_e8U/hq720.jpg?host=i.ytimg.com&rs=AOn4CLBqa14dg1Iez6d7ZRwBqPlh1HWgsQ&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiLy6m7Bhjg6gQg4K"
+          "time_ms": 691,
+          "body_sample": "{\"items\":[{\"url\":\"/channel/UCln9P4Qm3-EAY4aiEPmRwEA\",\"type\":\"channel\",\"name\":\"Ado\",\"thumbnail\":\"https://proxy.piped.private.coffee/BKpE74RwbPJ8zLaad9Y2XoX7SmIEsoma1KB8dNzwtWwiOqgTNnYI_guEP1iAaTBrdk4nHakx=s176-c-k-c0x00ffffff-no-rw-mo?host=yt3.ggpht.com\",\"description\":\"元気です。\",\"subscribers\":9790000,\"videos\":-1,\"verified\""
         },
         {
           "kind": "search",
-          "term": "iris out",
+          "term": "erika",
           "filter": "music_songs",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=iris%20out&filter=music_songs",
+          "url": "https://api.piped.private.coffee/search?q=erika&filter=music_songs",
           "ok": true,
           "status": 200,
-          "time_ms": 578,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Cb0JZhdmjtg\",\"type\":\"stream\",\"title\":\"IRIS OUT\",\"thumbnail\":\"https://proxy.piped.private.coffee/VGf2lFXKQdSyrz2g3Czj66doPtUxvJBrWDK6UFeOj8zRqS-tgs_D8FG5-8pYTX-Uh9FxZBDJIXtN1nKF=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Kenshi Yonezu\",\"uploaderUrl\":\"/channel/UCC_OGcKdYY-"
+          "time_ms": 345,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=m7go_IdCw1Y\",\"type\":\"stream\",\"title\":\"Fckd up\",\"thumbnail\":\"https://proxy.piped.private.coffee/K4Z9oF9jFvRg7G3Zqr56Xxl-2HGuE3Ifi4gXzTa_qfgksrTfVjo_sqG8BfQyIY49gxPc4hKkGXuqPECn=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Erika Isac\",\"uploaderUrl\":\"/channel/UCBUZRN0KFO67LPN"
         },
         {
           "kind": "search",
-          "term": "союз советский социалистических республик",
+          "term": "imagine dragons",
           "filter": "music_videos",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&filter=music_videos",
+          "url": "https://api.piped.private.coffee/search?q=imagine%20dragons&filter=music_videos",
           "ok": true,
           "status": 200,
-          "time_ms": 413,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=xb2C2spiEWE\",\"type\":\"stream\",\"title\":\"Государственный гимн Союза Советских Социалистических Республик (СССР)\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/xb2C2spiEWE/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3l5xBzn8yi6lHvWm9Yr23I6gk_1FQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"upload"
+          "time_ms": 436,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=qQW4Aegqvj8\",\"type\":\"stream\",\"title\":\"Imagine Dragons - Warriors (Lyrics)\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/qQW4Aegqvj8/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3nNZLSGQoy--Zx3mk_B-fmFtXsSXQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"7clouds\",\"uploaderUrl\":nul"
         }
       ],
       "metrics": {
@@ -167,11 +167,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 171,
-        "avg_search_ms": 548,
-        "combined_latency_ms": 719
+        "avg_suggestion_ms": 267,
+        "avg_search_ms": 491,
+        "combined_latency_ms": 758
       },
-      "checked_at": "2026-12-12T06:03:18.252Z",
+      "checked_at": "2026-12-12T22:38:30.394Z",
       "version": "2026.0.0",
       "isLatest": true
     }
