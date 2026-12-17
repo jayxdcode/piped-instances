@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:47:03.075Z",
+  "generated_at": "2026-12-17T18:17:22.062Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
@@ -11,13 +11,23 @@
       "suggestions": [
         {
           "kind": "suggest",
-          "term": "союз советский социалистических республик",
+          "term": "erika",
           "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&music=true",
+          "url": "https://api.piped.private.coffee/suggestions?query=erika&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 208,
-          "body_sample": "[\"cccp national anthem 1977\",\"советский гимн 1944\",\"soviet anthem 1977 parade\",\"soviet national anthem 1977\"]"
+          "time_ms": 176,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika isac\",\"erika diane\",\"erika piano tutorial\",\"erika\",\"erika hitler\",\"erika jayne\",\"erika costell\",\"erika knight\",\"erika i don't know\",\"erika knight vs carla jade\",\"erika kirk druski\",\"erika kirk entrance\"]"
+        },
+        {
+          "kind": "suggest",
+          "term": "iris out",
+          "path": "/suggestions",
+          "url": "https://api.piped.private.coffee/suggestions?query=iris%20out&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 159,
+          "body_sample": "[\"iris out\",\"iris out kenshi yonezu\",\"iris out reaction\",\"iris out english cover\",\"iris out piano\",\"iris out dance\",\"iris out live\",\"iris out 1 hour\",\"iris out lyrics\",\"iris out chainsaw man\",\"iris out cover\",\"iris out english\",\"iris out opening\",\"iris out guitar\"]"
         },
         {
           "kind": "suggest",
@@ -26,18 +36,8 @@
           "url": "https://api.piped.private.coffee/suggestions?query=rick%20astley&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 150,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley together forever\",\"rick astley glastonbury 2023\",\"rick astley live\",\"rick astley whenever you need somebody\",\"rick astley songs\",\"rick astley cry for help\",\"rick astley foo fighters\",\"rick astley blossoms\",\"rick astley youtube\",\""
-        },
-        {
-          "kind": "suggest",
-          "term": "imagine dragons",
-          "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=imagine%20dragons&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 174,
-          "body_sample": "[\"imagine dragons\",\"imagine dragons demons\",\"imagine dragons believer\",\"imagine dragons thunder\",\"imagine dragons live\",\"imagine dragons radioactive\",\"imagine dragons playlist\",\"imagine dragons bones\",\"imagine dragons enemy\",\"imagine dragons lyrics\",\"imagine dragons on top of the world\",\"imagine dragons demons live\",\"i"
+          "time_ms": 160,
+          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley together forever\",\"rick astley youtube\",\"rick astley glastonbury 2023\",\"rick astley live\",\"rick astley whenever you need somebody\",\"rick astley songs\",\"rick astley cry for help\",\"rick astley foo fighters\",\"rick astley blossoms\",\""
         }
       ],
       "searches": [
@@ -49,8 +49,8 @@
           "url": "https://api.piped.private.coffee/search?q=erika&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 654,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=VZFB-Kua080\",\"type\":\"stream\",\"title\":\"\\uD83D\\uDEA8Nick Shirley Just Put Fox News in an AWKWARD Position…\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/VZFB-Kua080/hq720_custom_2.jpg?host=i.ytimg.com&rs=AOn4CLDIQHqx9a0P4VOnI4sdwBBWTbW_VQ&sqp=CMyyj9kG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGA"
+          "time_ms": 728,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=O6vDt6p3wCs\",\"type\":\"stream\",\"title\":\"HEINO & „Erika“ Jetzt eskaliert es komplett!\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/O6vDt6p3wCs/hq720_custom_2.jpg?host=i.ytimg.com&rs=AOn4CLCo-CYUs6LuQ5ACXfN-bLdLigJBsQ&sqp=CKTNkNkG-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg%3D%3D\",\"uploa"
         },
         {
           "kind": "search",
@@ -60,19 +60,19 @@
           "url": "https://api.piped.private.coffee/search?q=iris%20out&filter=music_songs",
           "ok": true,
           "status": 200,
-          "time_ms": 484,
+          "time_ms": 570,
           "body_sample": "{\"items\":[{\"url\":\"/watch?v=Cb0JZhdmjtg\",\"type\":\"stream\",\"title\":\"IRIS OUT\",\"thumbnail\":\"https://proxy.piped.private.coffee/VGf2lFXKQdSyrz2g3Czj66doPtUxvJBrWDK6UFeOj8zRqS-tgs_D8FG5-8pYTX-Uh9FxZBDJIXtN1nKF=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Kenshi Yonezu\",\"uploaderUrl\":\"/channel/UCC_OGcKdYY-"
         },
         {
           "kind": "search",
-          "term": "Never Gonna Give You Up",
+          "term": "союз советский социалистических республик",
           "filter": "music_videos",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=Never%20Gonna%20Give%20You%20Up&filter=music_videos",
+          "url": "https://api.piped.private.coffee/search?q=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&filter=music_videos",
           "ok": true,
           "status": 200,
-          "time_ms": 567,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=hvL1339luv0\",\"type\":\"stream\",\"title\":\"Never gonna Meow you up\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/hvL1339luv0/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3m4N-PN9fgKnpkDHyJ3FX4Ursy2dw&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Rapid Liquid\",\"uploaderUrl\":null,\"uplo"
+          "time_ms": 637,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=xb2C2spiEWE\",\"type\":\"stream\",\"title\":\"Государственный гимн Союза Советских Социалистических Республик (СССР)\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/xb2C2spiEWE/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3l5xBzn8yi6lHvWm9Yr23I6gk_1FQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"upload"
         }
       ],
       "metrics": {
@@ -81,11 +81,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 177,
-        "avg_search_ms": 568,
-        "combined_latency_ms": 745
+        "avg_suggestion_ms": 165,
+        "avg_search_ms": 645,
+        "combined_latency_ms": 810
       },
-      "checked_at": "2026-12-17T12:47:01.934Z",
+      "checked_at": "2026-12-17T18:17:21.110Z",
       "version": "2026.0.0",
       "isLatest": true
     },
@@ -97,13 +97,23 @@
       "suggestions": [
         {
           "kind": "suggest",
+          "term": "ado",
+          "path": "/suggestions",
+          "url": "https://pipedapi.ducks.party/suggestions?query=ado&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 150,
+          "body_sample": "[\"adopt me\",\"ado\",\"adore you\",\"adom fm 106.3 live\",\"adom tv live\",\"adolescence\",\"adopt me trading\",\"adopt me christmas\",\"adopt me house build\",\"adoration live\",\"adolf hıtler vs darth vader\",\"adolf hitler\",\"adore you miley cyrus\",\"adonai\"]"
+        },
+        {
+          "kind": "suggest",
           "term": "erika",
           "path": "/suggestions",
           "url": "https://pipedapi.ducks.party/suggestions?query=erika&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 173,
-          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika isac\",\"erika diane\",\"erika piano tutorial\",\"erika\",\"erika hitler\",\"erika jayne\",\"erika knight\",\"erika i don't know\",\"erika knight vs carla jade\",\"erika kirk druski\",\"erika kirk entrance\",\"erika costell\"]"
+          "time_ms": 143,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika isac\",\"erika diane\",\"erika piano tutorial\",\"erika\",\"erika hitler\",\"erika jayne\",\"erika costell\",\"erika knight\",\"erika i don't know\",\"erika knight vs carla jade\",\"erika kirk druski\",\"erika kirk entrance\"]"
         },
         {
           "kind": "suggest",
@@ -112,42 +122,32 @@
           "url": "https://pipedapi.ducks.party/suggestions?query=rick%20astley&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 165,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley together forever\",\"rick astley glastonbury 2023\",\"rick astley live\",\"rick astley whenever you need somebody\",\"rick astley songs\",\"rick astley cry for help\",\"rick astley foo fighters\",\"rick astley blossoms\",\"rick astley youtube\",\""
-        },
-        {
-          "kind": "suggest",
-          "term": "iris out",
-          "path": "/suggestions",
-          "url": "https://pipedapi.ducks.party/suggestions?query=iris%20out&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 137,
-          "body_sample": "[\"iris out\",\"iris out reaction\",\"iris out kenshi yonezu\",\"iris out english cover\",\"iris out piano\",\"iris out dance\",\"iris out 1 hour\",\"iris out live\",\"iris out lyrics\",\"iris out chainsaw man\",\"iris out cover\",\"iris out english\",\"iris out opening\",\"iris out guitar\"]"
+          "time_ms": 167,
+          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley together forever\",\"rick astley youtube\",\"rick astley glastonbury 2023\",\"rick astley live\",\"rick astley whenever you need somebody\",\"rick astley songs\",\"rick astley cry for help\",\"rick astley foo fighters\",\"rick astley blossoms\",\""
         }
       ],
       "searches": [
         {
           "kind": "search",
-          "term": "iris out",
+          "term": "ado",
           "filter": "all",
           "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=iris%20out&filter=all",
+          "url": "https://pipedapi.ducks.party/search?q=ado&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 779,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=LmZD-TU96q4\",\"type\":\"stream\",\"title\":\"Kenshi Yonezu - IRIS OUT\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/LmZD-TU96q4/hq2.jpg?host=i.ytimg.com&rs=AOn4CLDk9Fh0GZzyOrkH1XCEtayTFbYBhA&sqp=-oaymwEcCOADEI4CSFXyq4qpAw4IARUAAIhCGAFwAcABBg%3D%3D\",\"uploaderName\":\"Kenshi Yonezu  米津玄師\",\"uploaderUr"
+          "time_ms": 900,
+          "body_sample": "{\"items\":[{\"url\":\"/channel/UCln9P4Qm3-EAY4aiEPmRwEA\",\"type\":\"channel\",\"name\":\"Ado\",\"thumbnail\":\"https://piped-proxy.ducks.party/BKpE74RwbPJ8zLaad9Y2XoX7SmIEsoma1KB8dNzwtWwiOqgTNnYI_guEP1iAaTBrdk4nHakx=s176-c-k-c0x00ffffff-no-rw-mo?host=yt3.ggpht.com\",\"description\":\"元気です。\",\"subscribers\":9830000,\"videos\":-1,\"verified\":tr"
         },
         {
           "kind": "search",
-          "term": "imagine dragons",
+          "term": "iris out",
           "filter": "music_songs",
           "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=imagine%20dragons&filter=music_songs",
+          "url": "https://pipedapi.ducks.party/search?q=iris%20out&filter=music_songs",
           "ok": true,
           "status": 200,
-          "time_ms": 475,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Kx7B-XvmFtE\",\"type\":\"stream\",\"title\":\"Believer\",\"thumbnail\":\"https://piped-proxy.ducks.party/weYQWfEwWNPOuAm34geXN1LkSYPlsJay78NnQgHC3PKsyZcdvBHIsMtqoFh3rioA4XgMdHMQd3h6vH6mbA=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Imagine Dragons\",\"uploaderUrl\":\"/channel/UC0aXrjVxG5"
+          "time_ms": 591,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Cb0JZhdmjtg\",\"type\":\"stream\",\"title\":\"IRIS OUT\",\"thumbnail\":\"https://piped-proxy.ducks.party/VGf2lFXKQdSyrz2g3Czj66doPtUxvJBrWDK6UFeOj8zRqS-tgs_D8FG5-8pYTX-Uh9FxZBDJIXtN1nKF=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Kenshi Yonezu\",\"uploaderUrl\":\"/channel/UCC_OGcKdYY-aWF"
         },
         {
           "kind": "search",
@@ -157,7 +157,7 @@
           "url": "https://pipedapi.ducks.party/search?q=rick%20astley&filter=music_videos",
           "ok": true,
           "status": 200,
-          "time_ms": 526,
+          "time_ms": 505,
           "body_sample": "{\"items\":[{\"url\":\"/watch?v=dQw4w9WgXcQ\",\"type\":\"stream\",\"title\":\"Never Gonna Give You Up\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/dQw4w9WgXcQ/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3lrEQLVd7aUH6RTaLjc4JkVVNINHQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Rick Astley\",\"uploaderUrl\":\"/channel/UCwZ"
         }
       ],
@@ -167,11 +167,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 158,
-        "avg_search_ms": 593,
-        "combined_latency_ms": 751
+        "avg_suggestion_ms": 153,
+        "avg_search_ms": 665,
+        "combined_latency_ms": 818
       },
-      "checked_at": "2026-12-17T12:47:01.867Z",
+      "checked_at": "2026-12-17T18:17:21.052Z",
       "version": "2026.0.0",
       "isLatest": true
     }
