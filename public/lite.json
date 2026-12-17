@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-17T18:17:22.062Z",
+  "generated_at": "2026-12-17T22:23:50.668Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
+    {
+      "name": "ducks.party",
+      "api_url": "https://pipedapi.ducks.party",
+      "cdn": "No",
+      "raw": "ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedapi.ducks.party/registered/badge)",
+      "metrics": {
+        "suggestion_success_count": 3,
+        "search_success_count": 3,
+        "suggestion_success_rate": 1,
+        "search_success_rate": 1,
+        "combined_success_rate": 1,
+        "avg_suggestion_ms": 166,
+        "avg_search_ms": 502,
+        "combined_latency_ms": 668
+      },
+      "checked_at": "2026-12-17T22:23:49.356Z",
+      "version": "2026.0.0",
+      "isLatest": true
+    },
     {
       "name": "private.coffee",
       "api_url": "https://api.piped.private.coffee",
@@ -15,29 +34,10 @@
         "search_success_rate": 1,
         "combined_success_rate": 1,
         "avg_suggestion_ms": 165,
-        "avg_search_ms": 645,
-        "combined_latency_ms": 810
+        "avg_search_ms": 521,
+        "combined_latency_ms": 686
       },
-      "checked_at": "2026-12-17T18:17:21.110Z",
-      "version": "2026.0.0",
-      "isLatest": true
-    },
-    {
-      "name": "ducks.party",
-      "api_url": "https://pipedapi.ducks.party",
-      "cdn": "No",
-      "raw": "ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedapi.ducks.party/registered/badge)",
-      "metrics": {
-        "suggestion_success_count": 3,
-        "search_success_count": 3,
-        "suggestion_success_rate": 1,
-        "search_success_rate": 1,
-        "combined_success_rate": 1,
-        "avg_suggestion_ms": 153,
-        "avg_search_ms": 665,
-        "combined_latency_ms": 818
-      },
-      "checked_at": "2026-12-17T18:17:21.052Z",
+      "checked_at": "2026-12-17T22:23:49.485Z",
       "version": "2026.0.0",
       "isLatest": true
     }
