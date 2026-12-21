@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:23:45.362Z",
+  "generated_at": "2026-12-21T00:38:43.430Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
@@ -14,11 +14,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 163,
-        "avg_search_ms": 516,
-        "combined_latency_ms": 679
+        "avg_suggestion_ms": 147,
+        "avg_search_ms": 440,
+        "combined_latency_ms": 587
       },
-      "checked_at": "2026-12-20T21:23:43.920Z",
+      "checked_at": "2026-12-21T00:38:41.811Z",
       "version": "2026.0.0",
       "isLatest": true
     },
@@ -33,11 +33,11 @@
         "suggestion_success_rate": 1,
         "search_success_rate": 1,
         "combined_success_rate": 1,
-        "avg_suggestion_ms": 169,
-        "avg_search_ms": 522,
-        "combined_latency_ms": 691
+        "avg_suggestion_ms": 155,
+        "avg_search_ms": 453,
+        "combined_latency_ms": 608
       },
-      "checked_at": "2026-12-20T21:23:44.038Z",
+      "checked_at": "2026-12-21T00:38:41.948Z",
       "version": "2026.0.0",
       "isLatest": true
     }
