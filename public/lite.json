@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-27T16:56:15.183Z",
+  "generated_at": "2026-12-27T21:20:51.029Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
-  "version_priority": null,
-  "instances": []
+  "version_priority": "2026.0.0",
+  "instances": [
+    {
+      "name": "private.coffee",
+      "api_url": "https://api.piped.private.coffee",
+      "cdn": "No",
+      "raw": "private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)",
+      "metrics": {
+        "suggestion_success_count": 3,
+        "search_success_count": 1,
+        "suggestion_success_rate": 1,
+        "search_success_rate": 0.3333333333333333,
+        "combined_success_rate": 0.6666666666666666,
+        "avg_suggestion_ms": 179,
+        "avg_search_ms": 690,
+        "combined_latency_ms": 869
+      },
+      "checked_at": "2026-12-27T21:20:51.028Z",
+      "version": "2026.0.0",
+      "isLatest": true
+    }
+  ]
 }
