@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T02:48:59.916Z",
+  "generated_at": "2026-12-27T10:00:42.994Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
-  "version_priority": "2026.0.0",
+  "version_priority": null,
   "instances": [
     {
       "name": "private.coffee",
@@ -11,33 +11,31 @@
       "suggestions": [
         {
           "kind": "suggest",
-          "term": "imagine dragons",
+          "term": "Never Gonna Give You Up",
           "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=imagine%20dragons&music=true",
+          "url": "https://api.piped.private.coffee/suggestions?query=Never%20Gonna%20Give%20You%20Up&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 569,
-          "body_sample": "[\"imagine dragons\",\"imagine dragons demons\",\"imagine dragons believer\",\"imagine dragons thunder\",\"imagine dragons live\",\"imagine dragons karaoke\",\"imagine dragons radioactive\",\"imagine dragons lyrics\",\"imagine dragons playlist\",\"imagine dragons sia\",\"imagine dragons bones\",\"imagine dragons enemy\",\"imagine dragons songs"
+          "time_ms": 161,
+          "body_sample": "[\"never gonna give you up\",\"never gonna give you up rick astley\",\"never gonna give you up karaoke\",\"never gonna give you up lyrics\",\"never gonna give you up remix\",\"never gonna give you up cover\",\"never gonna give you up piano\",\"never gonna give you up barry white\",\"never gonna give you up meme\",\"never gonna give you u"
+        },
+        {
+          "kind": "suggest",
+          "term": "erika",
+          "path": "/suggestions",
+          "url": "https://api.piped.private.coffee/suggestions?query=erika&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 210,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika hitler\",\"erika isac\",\"erika piano tutorial\",\"erika\",\"erika jayne\",\"erika knight\",\"erika costell\",\"erika i don't know\",\"erika piano song\",\"erika knight vs carla jade\",\"erika kirk druski\"]"
         },
         {
           "kind": "suggest",
           "term": "rick astley",
           "path": "/suggestions",
           "url": "https://api.piped.private.coffee/suggestions?query=rick%20astley&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 351,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley glastonbury 2023\",\"rick astley foo fighters\",\"rick astley karaoke\",\"rick astley the smiths\",\"rick astley together forever\",\"rick astley live\",\"rick astley songs\",\"rick astley cry for help\",\"rick astley never gonna give you up karaoke\",\"rick astley take m"
-        },
-        {
-          "kind": "suggest",
-          "term": "iris out",
-          "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=iris%20out&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 208,
-          "body_sample": "[\"iris out\",\"iris out kenshi yonezu\",\"iris out english cover\",\"iris out piano\",\"iris out dance\",\"iris out reaction\",\"iris out karaoke\",\"iris out guitar\",\"iris out live\",\"iris out 1 hour\",\"iris out cover\",\"iris out lyrics\",\"iris out chainsaw man\",\"iris out english\"]"
+          "ok": false,
+          "err": "AbortError: The operation was aborted."
         }
       ],
       "searches": [
@@ -49,19 +47,19 @@
           "url": "https://api.piped.private.coffee/search?q=Never%20Gonna%20Give%20You%20Up&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 611,
+          "time_ms": 964,
           "body_sample": "{\"items\":[{\"url\":\"/watch?v=dQw4w9WgXcQ\",\"type\":\"stream\",\"title\":\"Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/dQw4w9WgXcQ/hq720.jpg?host=i.ytimg.com&rs=AOn4CLDRxusbm2_TGTnDWEIhBTYW2cUQkw&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg%3D%3D\""
         },
         {
           "kind": "search",
-          "term": "rick astley",
+          "term": "союз советский социалистических республик",
           "filter": "music_songs",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=rick%20astley&filter=music_songs",
-          "ok": false,
-          "status": 500,
-          "time_ms": 5974,
-          "body_sample": "{\"error\":\"org.schabi.newpipe.extractor.exceptions.ParsingException: Got HTML document, expected JSON response (latest url was: \\\"https://music.youtube.com/youtubei/v1/search?prettyPrint=false\\\")\\n\\tat org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper.getValidJsonResponseBody(YoutubeParsingHelper.java:1"
+          "url": "https://api.piped.private.coffee/search?q=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&filter=music_songs",
+          "ok": true,
+          "status": 200,
+          "time_ms": 504,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=lZhAwb5NrCA\",\"type\":\"stream\",\"title\":\"Советская цивилизация. От начала до наших дней - Глава 30\",\"thumbnail\":\"https://proxy.piped.private.coffee/DX7uIkjxbqttlP0iMNJjSNXI5j_KSnQfmKmFV0NORs5H_FrpD4eoyOC50sKfonPozvS2h15VXFbkyao=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Оле"
         },
         {
           "kind": "search",
@@ -70,24 +68,22 @@
           "path": "/search",
           "url": "https://api.piped.private.coffee/search?q=erika&filter=music_videos",
           "ok": false,
-          "status": 500,
-          "time_ms": 7898,
-          "body_sample": "{\"error\":\"org.schabi.newpipe.extractor.exceptions.ParsingException: Got HTML document, expected JSON response (latest url was: \\\"https://music.youtube.com/youtubei/v1/search?prettyPrint=false\\\")\\n\\tat org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper.getValidJsonResponseBody(YoutubeParsingHelper.java:1"
+          "err": "AbortError: The operation was aborted."
         }
       ],
       "metrics": {
-        "suggestion_success_count": 3,
-        "search_success_count": 1,
-        "suggestion_success_rate": 1,
-        "search_success_rate": 0.3333333333333333,
+        "suggestion_success_count": 2,
+        "search_success_count": 2,
+        "suggestion_success_rate": 0.6666666666666666,
+        "search_success_rate": 0.6666666666666666,
         "combined_success_rate": 0.6666666666666666,
-        "avg_suggestion_ms": 376,
-        "avg_search_ms": 611,
-        "combined_latency_ms": 987
+        "avg_suggestion_ms": 186,
+        "avg_search_ms": 734,
+        "combined_latency_ms": 920
       },
-      "checked_at": "2026-12-27T02:48:59.916Z",
-      "version": "2026.0.0",
-      "isLatest": true
+      "checked_at": "2026-12-27T10:00:42.994Z",
+      "version": null,
+      "isLatest": false
     }
   ]
 }
