@@ -1,8 +1,94 @@
 {
-  "generated_at": "2026-12-30T01:29:54.968Z",
+  "generated_at": "2026-12-30T08:33:43.670Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
+    {
+      "name": "private.coffee",
+      "api_url": "https://api.piped.private.coffee",
+      "cdn": "No",
+      "raw": "private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)",
+      "suggestions": [
+        {
+          "kind": "suggest",
+          "term": "ado",
+          "path": "/suggestions",
+          "url": "https://api.piped.private.coffee/suggestions?query=ado&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 178,
+          "body_sample": "[\"adopt me\",\"ado\",\"adolescence\",\"adom tv live\",\"adore you\",\"adopt me house build\",\"adobe must die\",\"adopt me trading\",\"adom fm 106.3 live\",\"adolescence interrogation scene\",\"adopt me live\",\"adolf hitler\",\"adoration live\",\"adore you miley cyrus\"]"
+        },
+        {
+          "kind": "suggest",
+          "term": "erika",
+          "path": "/suggestions",
+          "url": "https://api.piped.private.coffee/suggestions?query=erika&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 181,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika\",\"erika jayne\",\"erika piano tutorial\",\"erika i don't know\",\"erika knight\",\"erika knight vs carla jade\",\"erika eleniak\",\"erika kirk druski\",\"erika kirk entrance\",\"erika costell\"]"
+        },
+        {
+          "kind": "suggest",
+          "term": "Never Gonna Give You Up",
+          "path": "/suggestions",
+          "url": "https://api.piped.private.coffee/suggestions?query=Never%20Gonna%20Give%20You%20Up&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 190,
+          "body_sample": "[\"never gonna give you up\",\"never gonna give you up rick astley\",\"never gonna give you up karaoke\",\"never gonna give you up remix\",\"never gonna give you up piano\",\"never gonna give you up lyrics\",\"never gonna give you up live\",\"never gonna give you up meme\",\"never gonna give you up voice crack\",\"never gonna give you up"
+        }
+      ],
+      "searches": [
+        {
+          "kind": "search",
+          "term": "ado",
+          "filter": "all",
+          "path": "/search",
+          "url": "https://api.piped.private.coffee/search?q=ado&filter=all",
+          "ok": true,
+          "status": 200,
+          "time_ms": 774,
+          "body_sample": "{\"items\":[{\"url\":\"/channel/UCln9P4Qm3-EAY4aiEPmRwEA\",\"type\":\"channel\",\"name\":\"Ado\",\"thumbnail\":\"https://proxy.piped.private.coffee/BKpE74RwbPJ8zLaad9Y2XoX7SmIEsoma1KB8dNzwtWwiOqgTNnYI_guEP1iAaTBrdk4nHakx=s176-c-k-c0x00ffffff-no-rw-mo?host=yt3.ggpht.com\",\"description\":\"元気です。\",\"subscribers\":9900000,\"videos\":-1,\"verified\""
+        },
+        {
+          "kind": "search",
+          "term": "imagine dragons",
+          "filter": "music_songs",
+          "path": "/search",
+          "url": "https://api.piped.private.coffee/search?q=imagine%20dragons&filter=music_songs",
+          "ok": true,
+          "status": 200,
+          "time_ms": 482,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=Kx7B-XvmFtE\",\"type\":\"stream\",\"title\":\"Believer\",\"thumbnail\":\"https://proxy.piped.private.coffee/weYQWfEwWNPOuAm34geXN1LkSYPlsJay78NnQgHC3PKsyZcdvBHIsMtqoFh3rioA4XgMdHMQd3h6vH6mbA=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Imagine Dragons\",\"uploaderUrl\":\"/channel/UC0aXrjV"
+        },
+        {
+          "kind": "search",
+          "term": "rick astley",
+          "filter": "music_videos",
+          "path": "/search",
+          "url": "https://api.piped.private.coffee/search?q=rick%20astley&filter=music_videos",
+          "ok": true,
+          "status": 200,
+          "time_ms": 490,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=dQw4w9WgXcQ\",\"type\":\"stream\",\"title\":\"Never Gonna Give You Up\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/dQw4w9WgXcQ/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3lrEQLVd7aUH6RTaLjc4JkVVNINHQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Rick Astley\",\"uploaderUrl\":\"/channel/U"
+        }
+      ],
+      "metrics": {
+        "suggestion_success_count": 3,
+        "search_success_count": 3,
+        "suggestion_success_rate": 1,
+        "search_success_rate": 1,
+        "combined_success_rate": 1,
+        "avg_suggestion_ms": 183,
+        "avg_search_ms": 582,
+        "combined_latency_ms": 765
+      },
+      "checked_at": "2026-12-30T08:33:18.484Z",
+      "version": "2026.0.0",
+      "isLatest": true
+    },
     {
       "name": "ducks.party",
       "api_url": "https://pipedapi.ducks.party",
@@ -16,162 +102,76 @@
           "url": "https://pipedapi.ducks.party/suggestions?query=erika&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 217,
-          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika\",\"erika jayne\",\"erika piano tutorial\",\"erika knight\",\"erika i don't know\",\"erika costell\",\"erika knight vs carla jade\",\"erika eleniak\",\"erika kirk druski\",\"erika kirk entrance\"]"
-        },
-        {
-          "kind": "suggest",
-          "term": "iris out",
-          "path": "/suggestions",
-          "url": "https://pipedapi.ducks.party/suggestions?query=iris%20out&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 195,
-          "body_sample": "[\"iris out\",\"iris out english cover\",\"iris out kenshi yonezu\",\"iris out piano\",\"iris out 1 hour\",\"iris out dance\",\"iris out reaction\",\"iris out live\",\"iris out chainsaw man\",\"iris out karaoke\",\"iris out lyrics\",\"iris out english\",\"iris out cover\",\"iris out opening\"]"
-        },
-        {
-          "kind": "suggest",
-          "term": "rick astley",
-          "path": "/suggestions",
-          "url": "https://pipedapi.ducks.party/suggestions?query=rick%20astley&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 191,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley foo fighters\",\"rick astley glastonbury 2023\",\"rick astley together forever\",\"rick astley cry for help\",\"rick astley songs\",\"rick astley live\",\"rick astley blossoms\",\"rick astley whenever you need somebody\",\"rick astley take me to"
-        }
-      ],
-      "searches": [
-        {
-          "kind": "search",
-          "term": "ado",
-          "filter": "all",
-          "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=ado&filter=all",
-          "ok": true,
-          "status": 200,
-          "time_ms": 789,
-          "body_sample": "{\"items\":[{\"url\":\"/channel/UCln9P4Qm3-EAY4aiEPmRwEA\",\"type\":\"channel\",\"name\":\"Ado\",\"thumbnail\":\"https://piped-proxy.ducks.party/BKpE74RwbPJ8zLaad9Y2XoX7SmIEsoma1KB8dNzwtWwiOqgTNnYI_guEP1iAaTBrdk4nHakx=s176-c-k-c0x00ffffff-no-rw-mo?host=yt3.ggpht.com\",\"description\":\"元気です。\",\"subscribers\":9900000,\"videos\":-1,\"verified\":tr"
-        },
-        {
-          "kind": "search",
-          "term": "erika",
-          "filter": "music_songs",
-          "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=erika&filter=music_songs",
-          "ok": true,
-          "status": 200,
-          "time_ms": 427,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=B4JbrK7oRxQ\",\"type\":\"stream\",\"title\":\"Trădare (Bonus Track)\",\"thumbnail\":\"https://piped-proxy.ducks.party/X7gNLS7hyKT8hDIL2HPuY7gLhq31FI66SdTVk3euvMQrKmZtKiXLCSN9alyuVX4pwMFO2xi7rxG65stdaw=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Erika Isac\",\"uploaderUrl\":\"/channel/UCB"
-        },
-        {
-          "kind": "search",
-          "term": "imagine dragons",
-          "filter": "music_videos",
-          "path": "/search",
-          "url": "https://pipedapi.ducks.party/search?q=imagine%20dragons&filter=music_videos",
-          "ok": true,
-          "status": 200,
-          "time_ms": 435,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=R4AbzwYOmNE\",\"type\":\"stream\",\"title\":\"Imagine Dragons - Believer - Pinkpop 2017 (HD Live Show)\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/R4AbzwYOmNE/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3kKNgJ8M64R4Gg77jZYhBota0_hXA&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Summervi"
-        }
-      ],
-      "metrics": {
-        "suggestion_success_count": 3,
-        "search_success_count": 3,
-        "suggestion_success_rate": 1,
-        "search_success_rate": 1,
-        "combined_success_rate": 1,
-        "avg_suggestion_ms": 201,
-        "avg_search_ms": 550,
-        "combined_latency_ms": 751
-      },
-      "checked_at": "2026-12-30T01:29:53.484Z",
-      "version": "2026.0.0",
-      "isLatest": true
-    },
-    {
-      "name": "private.coffee",
-      "api_url": "https://api.piped.private.coffee",
-      "cdn": "No",
-      "raw": "private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)",
-      "suggestions": [
-        {
-          "kind": "suggest",
-          "term": "erika",
-          "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=erika&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 221,
-          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika\",\"erika jayne\",\"erika piano tutorial\",\"erika knight\",\"erika i don't know\",\"erika costell\",\"erika knight vs carla jade\",\"erika eleniak\",\"erika kirk druski\",\"erika kirk entrance\"]"
-        },
-        {
-          "kind": "suggest",
-          "term": "rick astley",
-          "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=rick%20astley&music=true",
-          "ok": true,
-          "status": 200,
-          "time_ms": 289,
-          "body_sample": "[\"rick astley\",\"rick astley never gonna give you up\",\"rick astley the smiths\",\"rick astley foo fighters\",\"rick astley glastonbury 2023\",\"rick astley together forever\",\"rick astley cry for help\",\"rick astley songs\",\"rick astley live\",\"rick astley blossoms\",\"rick astley whenever you need somebody\",\"rick astley take me to"
+          "time_ms": 193,
+          "body_sample": "[\"erika kirk\",\"erika piano\",\"erika diane\",\"erika isac\",\"erika\",\"erika jayne\",\"erika piano tutorial\",\"erika i don't know\",\"erika knight\",\"erika knight vs carla jade\",\"erika eleniak\",\"erika kirk druski\",\"erika kirk entrance\",\"erika costell\"]"
         },
         {
           "kind": "suggest",
           "term": "союз советский социалистических республик",
           "path": "/suggestions",
-          "url": "https://api.piped.private.coffee/suggestions?query=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&music=true",
+          "url": "https://pipedapi.ducks.party/suggestions?query=%D1%81%D0%BE%D1%8E%D0%B7%20%D1%81%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9%20%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D1%85%20%D1%80%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA&music=true",
           "ok": true,
           "status": 200,
-          "time_ms": 230,
+          "time_ms": 202,
           "body_sample": "[\"cccp national anthem 1977\",\"soviet anthem belarus\",\"soviet national anthem 1977\",\"soviet anthem 1977 parade\"]"
+        },
+        {
+          "kind": "suggest",
+          "term": "ado",
+          "path": "/suggestions",
+          "url": "https://pipedapi.ducks.party/suggestions?query=ado&music=true",
+          "ok": true,
+          "status": 200,
+          "time_ms": 162,
+          "body_sample": "[\"adopt me\",\"ado\",\"adolescence\",\"adom tv live\",\"adore you\",\"adopt me house build\",\"adobe must die\",\"adopt me trading\",\"adom fm 106.3 live\",\"adolescence interrogation scene\",\"adopt me live\",\"adolf hitler\",\"adoration live\",\"adore you miley cyrus\"]"
         }
       ],
       "searches": [
         {
           "kind": "search",
-          "term": "imagine dragons",
+          "term": "erika",
           "filter": "all",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=imagine%20dragons&filter=all",
+          "url": "https://pipedapi.ducks.party/search?q=erika&filter=all",
           "ok": true,
           "status": 200,
-          "time_ms": 875,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=fKopy74weus\",\"type\":\"stream\",\"title\":\"Imagine Dragons - Thunder\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/fKopy74weus/hq720.jpg?host=i.ytimg.com&rs=AOn4CLAMC91LsuS5NfO19icn1QMrClfR_g&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg%3D%3D\",\"uploaderName\":\"ImagineDragons\",\"uploaderU"
+          "time_ms": 830,
+          "body_sample": "{\"items\":[{\"url\":\"/watch?v=l9cCfCOf5Mk\",\"type\":\"stream\",\"title\":\"Erika Kirk sème le doute : tout le monde se demande si ces enfants sont bien les siens après la p...\",\"thumbnail\":\"https://piped-proxy.ducks.party/vi/l9cCfCOf5Mk/hq720.jpg?host=i.ytimg.com&rs=AOn4CLCRImDW0Ghy9DKg6NLi-rQSKiUeIg&sqp=-oaymwEcCNAFEJQDSFXyq4qp"
         },
         {
           "kind": "search",
-          "term": "erika",
+          "term": "imagine dragons",
           "filter": "music_songs",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=erika&filter=music_songs",
-          "ok": true,
-          "status": 200,
-          "time_ms": 475,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=GXb1jQgPB9c\",\"type\":\"stream\",\"title\":\"Nadia\",\"thumbnail\":\"https://proxy.piped.private.coffee/ChoqNHPygrnMTgM5Hmy6lp97Wt3I-lbV89dFlN9EMe2rTr8-ohE93WIL7lMobEg1zufy7MOJBO9YHy0=w120-h120-l90-rw?host=yt3.googleusercontent.com\",\"uploaderName\":\"Erika Isac\",\"uploaderUrl\":\"/channel/UCBUZRN0KFO67LPNVkn"
+          "url": "https://pipedapi.ducks.party/search?q=imagine%20dragons&filter=music_songs",
+          "ok": false,
+          "status": 500,
+          "time_ms": 9521,
+          "body_sample": "{\"error\":\"org.schabi.newpipe.extractor.exceptions.ParsingException: Got HTML document, expected JSON response (latest url was: \\\"https://music.youtube.com/youtubei/v1/search?prettyPrint=false\\\")\\n\\tat org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper.getValidJsonResponseBody(YoutubeParsingHelper.java:1"
         },
         {
           "kind": "search",
-          "term": "Never Gonna Give You Up",
+          "term": "iris out",
           "filter": "music_videos",
           "path": "/search",
-          "url": "https://api.piped.private.coffee/search?q=Never%20Gonna%20Give%20You%20Up&filter=music_videos",
-          "ok": true,
-          "status": 200,
-          "time_ms": 464,
-          "body_sample": "{\"items\":[{\"url\":\"/watch?v=dQw4w9WgXcQ\",\"type\":\"stream\",\"title\":\"Never Gonna Give You Up\",\"thumbnail\":\"https://proxy.piped.private.coffee/vi/dQw4w9WgXcQ/hqdefault.jpg?host=i.ytimg.com&rs=AMzJL3lrEQLVd7aUH6RTaLjc4JkVVNINHQ&sqp=-oaymwEWCJADEOEBIAQqCggAEOADGC0guwJIWg\",\"uploaderName\":\"Rick Astley\",\"uploaderUrl\":\"/channel/U"
+          "url": "https://pipedapi.ducks.party/search?q=iris%20out&filter=music_videos",
+          "ok": false,
+          "status": 500,
+          "time_ms": 5435,
+          "body_sample": "{\"error\":\"org.schabi.newpipe.extractor.exceptions.ParsingException: Got HTML document, expected JSON response (latest url was: \\\"https://music.youtube.com/youtubei/v1/search?prettyPrint=false\\\")\\n\\tat org.schabi.newpipe.extractor.services.youtube.YoutubeParsingHelper.getValidJsonResponseBody(YoutubeParsingHelper.java:1"
         }
       ],
       "metrics": {
         "suggestion_success_count": 3,
-        "search_success_count": 3,
+        "search_success_count": 1,
         "suggestion_success_rate": 1,
-        "search_success_rate": 1,
-        "combined_success_rate": 1,
-        "avg_suggestion_ms": 247,
-        "avg_search_ms": 605,
-        "combined_latency_ms": 852
+        "search_success_rate": 0.3333333333333333,
+        "combined_success_rate": 0.6666666666666666,
+        "avg_suggestion_ms": 186,
+        "avg_search_ms": 830,
+        "combined_latency_ms": 1016
       },
-      "checked_at": "2026-12-30T01:29:53.885Z",
+      "checked_at": "2026-12-30T08:33:43.670Z",
       "version": "2026.0.0",
       "isLatest": true
     }
