@@ -1,27 +1,8 @@
 {
-  "generated_at": "2026-12-30T08:33:43.670Z",
+  "generated_at": "2026-12-30T16:55:42.930Z",
   "source": "https://raw.githubusercontent.com/TeamPiped/documentation/refs/heads/main/content/docs/public-instances/index.md",
   "version_priority": "2026.0.0",
   "instances": [
-    {
-      "name": "private.coffee",
-      "api_url": "https://api.piped.private.coffee",
-      "cdn": "No",
-      "raw": "private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)",
-      "metrics": {
-        "suggestion_success_count": 3,
-        "search_success_count": 3,
-        "suggestion_success_rate": 1,
-        "search_success_rate": 1,
-        "combined_success_rate": 1,
-        "avg_suggestion_ms": 183,
-        "avg_search_ms": 582,
-        "combined_latency_ms": 765
-      },
-      "checked_at": "2026-12-30T08:33:18.484Z",
-      "version": "2026.0.0",
-      "isLatest": true
-    },
     {
       "name": "ducks.party",
       "api_url": "https://pipedapi.ducks.party",
@@ -29,15 +10,34 @@
       "raw": "ducks.party | https://pipedapi.ducks.party | 🇳🇱 | No | ![](https://pipedapi.ducks.party/registered/badge)",
       "metrics": {
         "suggestion_success_count": 3,
+        "search_success_count": 3,
+        "suggestion_success_rate": 1,
+        "search_success_rate": 1,
+        "combined_success_rate": 1,
+        "avg_suggestion_ms": 185,
+        "avg_search_ms": 587,
+        "combined_latency_ms": 772
+      },
+      "checked_at": "2026-12-30T16:55:12.837Z",
+      "version": "2026.0.0",
+      "isLatest": true
+    },
+    {
+      "name": "private.coffee",
+      "api_url": "https://api.piped.private.coffee",
+      "cdn": "No",
+      "raw": "private.coffee | https://api.piped.private.coffee | 🇦🇹 | No | ![](https://api.piped.private.coffee/registered/badge)",
+      "metrics": {
+        "suggestion_success_count": 3,
         "search_success_count": 1,
         "suggestion_success_rate": 1,
         "search_success_rate": 0.3333333333333333,
         "combined_success_rate": 0.6666666666666666,
         "avg_suggestion_ms": 186,
-        "avg_search_ms": 830,
-        "combined_latency_ms": 1016
+        "avg_search_ms": 641,
+        "combined_latency_ms": 827
       },
-      "checked_at": "2026-12-30T08:33:43.670Z",
+      "checked_at": "2026-12-30T16:55:42.930Z",
       "version": "2026.0.0",
       "isLatest": true
     }
